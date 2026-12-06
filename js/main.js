@@ -215,6 +215,21 @@ function initProjects() {
 
   var projects = validProjects();
   var status = document.querySelector("#filter-status");
+  var usedCategories = {};
+  projects.forEach(function (project) {
+    usedCategories[project.category] = true;
+  });
+  var categoryCount = 0;
+  filters.querySelectorAll("button[data-filter]").forEach(function (button) {
+    var name = button.getAttribute("data-filter");
+    if (name === "All") return;
+    if (!usedCategories[name]) {
+      button.hidden = true;
+      return;
+    }
+    categoryCount += 1;
+  });
+  if (categoryCount < 2) filters.hidden = true;
 
   function render(filter, announce) {
     var list =

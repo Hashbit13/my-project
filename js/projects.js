@@ -14,32 +14,32 @@ var PROJECTS = [
     title: "Longitudinal Discontinuity in a Pipe",
     category: "Inspection",
     summary:
-      "Automated ultrasonic testing found a subsurface longitudinal discontinuity. It was revealed, removed, and the remaining wall was checked before the pipe went on.",
+      "Automated ultrasonic testing found a subsurface longitudinal discontinuity. I confirmed it, removed it, and released the pipe only after the remaining wall was thick enough.",
     description:
-      "An automated ultrasonic unit found a subsurface longitudinal discontinuity in a pipe. Magnetic particle testing revealed it, grinding removed it, and a pulse-echo check showed the remaining wall was acceptable.",
+      "An automated ultrasonic unit found a subsurface longitudinal discontinuity in a pipe. I revealed it with magnetic particle testing, ground it out, and used a pulse-echo check to decide if the remaining wall was still acceptable.",
     tools: [
       "Automated ultrasonic unit",
       "AC electromagnetic yoke",
       "Dry ferromagnetic powder",
       "Handheld grinder",
       "Pulse-echo transducer",
-      "Couplant",
     ],
     problem:
-      "An automated ultrasonic unit found a subsurface longitudinal discontinuity in a pipe. The pipe could not go on until the defect was located, removed, and the remaining body wall was checked.",
+      "An automated ultrasonic unit found a subsurface longitudinal discontinuity in a pipe. The finding was not yet a decision. The pipe had to stay until the defect could be seen, removed, and the remaining body wall proved thick enough.",
     approach:
-      "I started from the ultrasonic finding. I used an AC electromagnetic yoke and dry ferromagnetic powder to reveal the defect so it could be removed. After grinding, I measured the remaining body wall with a pulse-echo transducer and couplant and checked that reading against the acceptable thickness.",
+      "Ultrasonic testing found what could not be seen. Magnetic particle testing showed where it was. I used an AC electromagnetic yoke and dry ferromagnetic powder to reveal the defect, then removed it with a handheld grinder. I did not release the pipe from the grind alone. I measured the remaining body wall with a pulse-echo transducer and couplant, and I held the pipe until that reading was within the acceptable thickness.",
     built:
-      "I revealed the discontinuity, removed it, and verified the wall that was left before releasing the pipe.",
+      "The job was a closed inspection: find the discontinuity, expose it, remove it, and prove the wall that was left.",
     builtPoints: [
-      "Magnetic particle test with an AC yoke and dry ferromagnetic powder",
-      "Removal of the defect with a handheld grinder",
-      "Remaining-wall reading with a pulse-echo transducer and couplant",
-      "Release of the pipe after the thickness was acceptable",
+      "Automated ultrasonic testing located the subsurface longitudinal discontinuity",
+      "An AC yoke and dry ferromagnetic powder revealed the defect for removal",
+      "A handheld grinder removed the defect",
+      "A pulse-echo transducer and couplant measured the remaining body wall",
+      "The pipe was released only after that thickness was acceptable",
     ],
     outcome:
-      "The defect was removed and the remaining body wall was within the acceptable thickness. I sent the pipe on.",
+      "The discontinuity was removed and the remaining body wall was within the acceptable thickness, so I sent the pipe on. If the wall had been under the limit, the pipe would have stayed.",
     demonstrates:
-      "I can take an ultrasonic finding through magnetic particle inspection, removal, and a thickness check, then make the call on whether the pipe is fit to continue.",
+      "I do not stop at the first indication. I confirm it with a second method, remove the defect, and check the remaining thickness before I release the part.",
   },
 ];
