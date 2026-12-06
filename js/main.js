@@ -366,7 +366,7 @@ function renderCaseStudy(root, projects) {
     '<section class="case-block"><h2><span class="num">02</span> Approach</h2><div class="body">' +
     paragraphs(project.approach) +
     "</div></section>" +
-    '<section class="case-block"><h2><span class="num">03</span> What I Built</h2><div class="body">' +
+    '<section class="case-block"><h2><span class="num">03</span> What I Did</h2><div class="body">' +
     paragraphs(project.built) +
     points +
     "</div></section>" +
