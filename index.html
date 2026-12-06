@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-title-template="{name} — Inspection, Code, and CAD">Joshua Bray — Inspection, Code, and CAD</title>
+  <meta name="description" content="Portfolio of Joshua Bray. Inspection work, plus automation, coding, and CAD tools that save time and solve real problems." data-template="Portfolio of {name}. Inspection work, plus automation, coding, and CAD tools that save time and solve real problems.">
+  <meta name="theme-color" content="#12110f">
+  <meta property="og:title" content="Joshua Bray — Inspection, Code, and CAD">
+  <meta property="og:description" content="Portfolio of Joshua Bray. Inspection work, plus automation, coding, and CAD tools that save time and solve real problems.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Schibsted+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" data-field="initials" aria-hidden="true">JB</span>
+        <span data-field="name">Joshua Bray</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Menu</span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+      <nav id="site-nav" class="nav-links" aria-label="Primary">
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content" tabindex="-1">
+    <section class="hero">
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <p class="kicker">Inspection</p>
+          <h1 data-field="name">Joshua Bray</h1>
+          <p class="lede" data-field="tagline">I build automation, code, and CAD tools that make inspection work faster and more reliable.</p>
+          <p class="support">Self-taught. I figure out the hard part and leave something the next shift can use.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">View Projects</a>
+            <a class="btn btn-ghost" href="#contact">Get in Touch</a>
+          </div>
+        </div>
+        <ul class="services">
+          <li>
+            <p class="service-name"><span class="num" aria-hidden="true">01</span> Automation</p>
+            <p class="service-note">Repeated steps, handled the same way every time.</p>
+          </li>
+          <li>
+            <p class="service-name"><span class="num" aria-hidden="true">02</span> Coding</p>
+            <p class="service-note">Small tools for the records and checks already in use.</p>
+          </li>
+          <li>
+            <p class="service-name"><span class="num" aria-hidden="true">03</span> CAD / SolidWorks</p>
+            <p class="service-note">Models and drawings for parts, fixtures, and setups.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects" class="section" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="kicker">Work</p>
+          <h2 id="projects-title">Projects</h2>
+          <p class="section-intro">Example work across automation, coding, and CAD. Each case study walks through the problem, the approach, what I built, and how it turned out.</p>
+        </header>
+        <div class="filters" id="filters" role="toolbar" aria-label="Filter projects" aria-controls="project-grid">
+          <button type="button" class="filter is-active" data-filter="All" aria-pressed="true">All</button>
+          <button type="button" class="filter" data-filter="Automation" aria-pressed="false">Automation</button>
+          <button type="button" class="filter" data-filter="Coding" aria-pressed="false">Coding</button>
+          <button type="button" class="filter" data-filter="CAD / SolidWorks" aria-pressed="false">CAD / SolidWorks</button>
+        </div>
+        <p id="filter-status" class="sr-only" role="status"></p>
+        <div id="project-grid" class="project-grid"></div>
+        <noscript>
+          <p class="noscript-note">The project list and case studies need JavaScript. About and contact on this page still work.</p>
+        </noscript>
+      </div>
+    </section>
+
+    <section id="about" class="section" aria-labelledby="about-title">
+      <div class="container about-layout">
+        <div class="about-copy">
+          <p class="kicker">Background</p>
+          <h2 id="about-title">About</h2>
+          <p>I work in inspection: magnetic particle, ultrasonic, and visual. I taught myself automation, coding, and SolidWorks to handle the slow parts of that work, like repeated records, missing tools, and setups that are hard to repeat the same way twice.</p>
+          <p>When something is unfamiliar, I break it into a smaller piece and test that. If it fails, I stay with it until I understand why. The goal is a result someone else can use: a record filled in the same way each time, a drawing the shop can build from, a process that keeps working when I am not standing there.</p>
+        </div>
+        <ul class="principles">
+          <li class="principle">
+            <strong>Self-taught</strong>
+            <p>I pick up the skill the job needs, then get far enough to deliver.</p>
+          </li>
+          <li class="principle">
+            <strong>Resilient</strong>
+            <p>When the first attempt breaks, I narrow the problem and try again.</p>
+          </li>
+          <li class="principle">
+            <strong>Practical</strong>
+            <p>The work is finished when someone can use it.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <div class="container contact-layout">
+        <div class="contact-copy">
+          <p class="kicker">Hello</p>
+          <h2 id="contact-title">Contact</h2>
+          <p class="section-intro">Have a repeated step on the job, a tool you need built, or a part that should be modeled and drawn? Send the problem.</p>
+          <div class="direct-links">
+            <a class="direct-link" data-email-link href="mailto:Joshuabray79@gmail.com">
+              <span class="direct-label">Email</span>
+              <span class="direct-value" data-field="email">Joshuabray79@gmail.com</span>
+            </a>
+            <a class="direct-link" data-linkedin-link href="https://www.linkedin.com/in/joshua-bray-991089175/" target="_blank" rel="noopener noreferrer">
+              <span class="direct-label">LinkedIn</span>
+              <span class="direct-value" data-field="linkedin-label">linkedin.com/in/joshua-bray-991089175</span>
+            </a>
+          </div>
+        </div>
+        <form id="contact-form" class="form-card" action="mailto:Joshuabray79@gmail.com" method="post" enctype="text/plain">
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required placeholder="Your name">
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required placeholder="you@company.com">
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" required maxlength="2000" placeholder="What are you trying to get done?"></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">Send message</button>
+          <p class="form-note">Opens your email app with the message ready to send. Nothing is stored on a server.</p>
+          <p id="form-status" class="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-name" data-field="name">Joshua Bray</p>
+      <p>Inspection, code, and CAD</p>
+      <p>© <span id="year">2026</span></p>
+    </div>
+  </footer>
+
+  <!-- Edit js/site.js for your name and contact details. Edit js/projects.js for the work. -->
+  <script src="js/site.js"></script>
+  <script src="js/projects.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
